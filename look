@@ -8,7 +8,7 @@ find . -type f -name 'a*' -print
 echo "Files ending with 'z':"
 find . -type f -name '*z' -print
 
-# Search for files starting with 'z' and ending with 'a'
-echo "Files starting with 'z' and ending with 'a':"
+# Search for files starting with 'z' and ending with 'a!'
+echo "Files starting with 'z' and ending with 'a!':"
 find . -type f -name 'z*a!' -print
 
