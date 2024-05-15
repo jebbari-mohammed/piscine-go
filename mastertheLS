@@ -1,1 +1,1 @@
-ls -lAt | awk '!/^\./ && !/^total/ {printf "%s%s, ", $9, ($1 ~ /^d/ ? "/" : "")}' | sed 's/, $//'
+ls -lAt | awk '!/^\./ && !/^total/ {printf "%s, ", $9, ($1 ~ /^d/ ? "/" : "")}' | sed 's/, $//'
