@@ -1,3 +1,5 @@
-#!/bin/bash
+# Use jq with interpolated HERO_ID variable
+name=$(curl -s https://learn.zone01oujda.ma/assets/superhero/all.json | jq -r --arg HERO_ID "$HERO_ID" '.[] | select(.id == ($HERO_ID | tonumber)) | .connections.relatives')
 
-echo "Marlo Chandler-Jones (wife); Polly (aunt); Mrs. Chandler (mother-in-law); Keith Chandler, Ray Chandler, three unidentified others (brothers-in-law); unidentified father (deceased); Jackie Shorr (alleged mother; unconfirmed)"
+# Print the name
+echo "$name"
