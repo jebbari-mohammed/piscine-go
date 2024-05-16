@@ -1,17 +1,26 @@
 package piscine
 
-import "github.com/01-edu/z01"
+import (
+	"github.com/01-edu/z01"
+)
 
 func PrintComb2() {
-	for i := 0; i < 100; i++ {
-		for j := i + 1; j < 100; j++ {
-			z01.PrintRune('0' + rune(i/10))
-			z01.PrintRune('0' + rune(i%10))
-			z01.PrintRune('0' + rune(j/10))
-			z01.PrintRune('0' + rune(j%10))
-			if i != 98 || j != 99 {
-				z01.PrintRune(',')
-				z01.PrintRune(' ')
+	for i := '0'; i <= '9'; i++ {
+		for j := '0'; j <= '8'; j++ {
+			for k := '0'; k <= '9'; k++ {
+				for l := '0'; l <= '9'; l++ {
+					if (i*10 + j) < (k*10 + l) {
+						z01.PrintRune(i)
+						z01.PrintRune(j)
+						z01.PrintRune(' ')
+						z01.PrintRune(k)
+						z01.PrintRune(l)
+						if i != '9' || j != '8' || k != '9' || l != '9' {
+							z01.PrintRune(',')
+							z01.PrintRune(' ')
+						}
+					}
+				}
 			}
 		}
 	}
