@@ -17,6 +17,7 @@ func main() {
 	z01.PrintRune('l')
 	z01.PrintRune('m')
 	z01.PrintRune('n')
+	z01.PrintRune('o')
 	z01.PrintRune('q')
 	z01.PrintRune('r')
 	z01.PrintRune('s')
