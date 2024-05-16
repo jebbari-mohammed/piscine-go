@@ -7,7 +7,6 @@ func PrintComb2() {
 		for j := i + 1; j < 100; j++ {
 			z01.PrintRune('0' + rune(i/10))
 			z01.PrintRune('0' + rune(i%10))
-			z01.PrintRune(' ')
 			z01.PrintRune('0' + rune(j/10))
 			z01.PrintRune('0' + rune(j%10))
 			if i != 98 || j != 99 {
