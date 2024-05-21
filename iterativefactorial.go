@@ -5,7 +5,7 @@ func IterativeFactorial(nb int) int {
 		return (1)
 	}
 
-	if nb > 0 && nb <= 200 {
+	if nb > 0 && nb <= 20 {
 		for i := nb - 1; i > 0; i-- {
 			nb = nb * i
 		}
