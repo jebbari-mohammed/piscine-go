@@ -5,7 +5,7 @@ func NRune(s string, n int) rune {
 	for range s {
 		i = i + 1
 	}
-	if n >= i || n < 0 {
+	if n >= i || n <= 0 {
 		return 0
 	}
 	return []rune(s)[n]
