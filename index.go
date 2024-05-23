@@ -1,8 +1,4 @@
-package main
-
-import (
-	"fmt"
-)
+package piscine
 
 func Index(s string, toFind string) int {
 	n := 0
@@ -17,10 +13,4 @@ func Index(s string, toFind string) int {
 		return -1
 	}
 	return n
-}
-
-func main() {
-	fmt.Println(Index("l%F8eVjz_KarO", "jz_Kar"))
-	fmt.Println(Index("Salut!", "alu"))
-	fmt.Println(Index("Ola!", "hOl"))
 }
