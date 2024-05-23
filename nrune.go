@@ -8,5 +8,5 @@ func NRune(s string, n int) rune {
 	if n >= i || n <= 0 {
 		return 0
 	}
-	return []rune(s)[n]
+	return []rune(s)[n-1]
 }
