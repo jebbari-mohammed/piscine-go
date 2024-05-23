@@ -7,7 +7,6 @@ func Index(s string, toFind string) int {
 	for range s {
 		if []rune(toFind)[n] == []rune(s)[x] {
 			n++
-			return x
 			if y == 1 {
 				return n
 			}
@@ -18,6 +17,7 @@ func Index(s string, toFind string) int {
 						return x
 					} else {
 						n--
+						return -1
 					}
 				}
 			}
