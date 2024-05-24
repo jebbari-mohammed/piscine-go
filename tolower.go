@@ -3,7 +3,7 @@ package piscine
 func ToLower(s string) string {
 	y := []rune(s)
 	for i, x := range y {
-		if x >= 'a' || x <= 'z' {
+		if x >= 'A' || x <= 'Z' {
 			y[i] = x + ('a' - 'A')
 		}
 	}
