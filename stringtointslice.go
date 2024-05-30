@@ -1,17 +1,11 @@
 package piscine
 
-import (
-	"strings"
-)
-
 func StringToIntSlice(str string) []int {
-	words := strings.Fields(str)
-	var result []int
+	var hu []int
 
-	for _, word := range words {
-		if len(word) > 0 {
-			result = append(result, int(word[0]))
-		}
+	for _, char := range str {
+		ki := int(char)
+		hu = append(hu, ki)
 	}
-	return result
+	return hu
 }
