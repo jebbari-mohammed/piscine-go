@@ -1,10 +1,10 @@
 package piscine
 
 type food struct {
-	burger  int
-	chips   int
-	nuggets int
-	// preptime int
+	burger   int
+	chips    int
+	nuggets  int
+	preptime int
 }
 
 func FoodDeliveryTime(order string) int {
@@ -18,6 +18,6 @@ func FoodDeliveryTime(order string) int {
 		return price.nuggets
 	default:
 		// Return 0 for unknown orders
-		return 0
+		return 404
 	}
 }
