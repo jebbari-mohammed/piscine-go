@@ -8,7 +8,7 @@ func DescendComb() {
 	for i := '9'; i >= '0'; i-- {
 		for j := '9'; j >= '1'; j-- {
 			for k := '9'; k >= '0'; k-- {
-				for l := '8'; l >= '0'; l-- {
+				for l := '9'; l >= '0'; l-- {
 					if (i*10)+j > (k*10)+l {
 						z01.PrintRune(i)
 						z01.PrintRune(j)
