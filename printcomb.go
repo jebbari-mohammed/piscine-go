@@ -10,7 +10,7 @@ for i:= '0' ; i<= '9' ; i++ {
         z01.PrintRune(i)
         z01.PrintRune(j)
         z01.PrintRune(k)
-                z01.PrintRune('\n')
+        z01.PrintRune('\n')
 
           break
         } 
