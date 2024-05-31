@@ -6,7 +6,7 @@ import (
 
 func DescendComb() {
 	for i := '9'; i >= '0'; i-- {
-		for j := '9'; j >= '1'; j-- {
+		for j := '9'; j >= '0'; j-- {
 			for k := '9'; k >= '0'; k-- {
 				for l := '9'; l >= '0'; l-- {
 					if (i*10)+j > (k*10)+l {
