@@ -1,11 +1,11 @@
 package piscine
 
 func StringToIntSlice(str string) []int {
-	var hu []int
+	var y []int
 
 	for _, char := range str {
-		ki := int(char)
-		hu = append(hu, ki)
+		x := int(char)
+		y = append(y, x)
 	}
-	return hu
+	return y
 }
