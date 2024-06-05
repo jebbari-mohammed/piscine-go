@@ -9,15 +9,14 @@ type food struct {
 
 func FoodDeliveryTime(order string) int {
 	price := food{burger: 15, chips: 10, nuggets: 12}
-	switch order {
-	case "burger":
+	if order == "burger" {
 		return price.burger
-	case "chips":
-		return price.chips
-	case "nuggets":
-		return price.nuggets
-	default:
-		// Return 0 for unknown orders
-		return 404
 	}
+	if order == "chips" {
+		return price.chips
+	}
+	if order == "nuggets" {
+		return price.nuggets
+	}
+	return 404
 }
